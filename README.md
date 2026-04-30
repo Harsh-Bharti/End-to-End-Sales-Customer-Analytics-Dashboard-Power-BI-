@@ -1,0 +1,1 @@
+Built an end-to-end Sales & Customer Analytics dashboard using Power BI with customers, orders, order details, and products data. Performed data cleaning, transformation, and data modeling by creating relationships. Developed DAX measures (Revenue, MTD, YTD) and a 3-page dashboard delivering clear, high-impact insights.
